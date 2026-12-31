@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-bg: #0b0c10;
+  --color-surface: #13161d;
+  --color-surface-elevated: #191d27;
+  --color-ink: #e5e7eb;
+  --color-muted: #9ca3af;
+  --color-gold: #d4af37;
+  --color-gold-soft: #e6c96c;
+  --color-hairline: rgba(255, 255, 255, 0.09);
+
+  /* Customer-requested warm rattan & earth palette (added alongside dark luxury theme) */
+  --color-cane: #d6ccb4;
+  --color-rattan: #b5a689;
+  --color-cognac: #a06844;
+  --color-driftwood: #6e5a45;
+  --color-espresso: #3d3126;
+
+  --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --bg: #0b0c10;
+  --surface: #13161d;
+  --ink: #e5e7eb;
+  --muted: #9ca3af;
+  --accent: #d4af37;
+  --border: rgba(255, 255, 255, 0.09);
+
+  /* Warm rattan & earth tokens */
+  --cane: #d6ccb4;
+  --rattan: #b5a689;
+  --cognac: #a06844;
+  --driftwood: #6e5a45;
+  --espresso: #3d3126;
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: rgba(212, 175, 55, 0.28);
+  color: #f9fafb;
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+.hairline {
+  border-color: var(--border);
+}
+
+.btn-gold {
+  background-color: #d4af37;
+  color: #0b0c10;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.btn-gold:hover:not(:disabled) {
+  background-color: #e6c96c;
+}
+
+.btn-gold:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-outline {
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #e5e7eb;
+  transition: border-color 180ms ease, color 180ms ease, background-color 180ms ease;
+}
+
+.btn-outline:hover:not(:disabled) {
+  border-color: #d4af37;
+  color: #d4af37;
+}
+
+/* Warm rattan & earth utility classes */
+.btn-cognac {
+  background-color: var(--cognac);
+  color: #f9f6ef;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.btn-cognac:hover:not(:disabled) {
+  background-color: #b47851;
+}
+
+.surface-espresso {
+  background-color: var(--espresso);
+  border-color: rgba(214, 204, 180, 0.2);
+}
+
+.badge-rattan {
+  background-color: rgba(181, 166, 137, 0.14);
+  border: 1px solid rgba(214, 204, 180, 0.28);
+  color: var(--cane);
+}
+
+.border-rattan {
+  border-color: rgba(181, 166, 137, 0.28);
+}

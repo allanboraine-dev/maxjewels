@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-label="Max Jewels Editorial Hero">
+  <defs>
+    <radialGradient id="spot" cx="55%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#2A2417"/>
+      <stop offset="40%" stop-color="#151720"/>
+      <stop offset="100%" stop-color="#0B0C10"/>
+    </radialGradient>
+    <linearGradient id="gold1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0BC"/>
+      <stop offset="40%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#7A5D12"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="18" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#spot)"/>
+  <circle cx="620" cy="560" r="360" fill="rgba(212,175,55,0.06)" filter="url(#glow)"/>
+  <rect x="64" y="64" width="1072" height="1372" fill="none" stroke="rgba(212,175,55,0.16)" stroke-width="1"/>
+  <!-- Draped luxury chain & pendant -->
+  <path d="M260,60 C310,480 470,790 600,820 C730,790 890,480 940,60" fill="none" stroke="url(#gold1)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M295,60 C340,450 480,750 600,775 C720,750 860,450 905,60" fill="none" stroke="rgba(245,226,163,0.45)" stroke-width="2.5"/>
+  <!-- Medallion & diamond core -->
+  <g transform="translate(600,900)">
+    <circle r="110" fill="#13161D" stroke="url(#gold1)" stroke-width="12"/>
+    <circle r="86" fill="none" stroke="rgba(212,175,55,0.5)" stroke-width="2"/>
+    <polygon points="0,-58 46,0 0,58 -46,0" fill="url(#gold1)" opacity="0.9"/>
+    <polygon points="0,-38 28,0 0,38 -28,0" fill="#FFF7DC" opacity="0.65"/>
+    <circle cx="0" cy="-120" r="14" fill="none" stroke="url(#gold1)" stroke-width="6"/>
+  </g>
+  <!-- Subtle sparkle stars -->
+  <g fill="#FFF0BC" opacity="0.75">
+    <path d="M430,420 L435,445 L460,450 L435,455 L430,480 L425,455 L400,450 L425,445 Z"/>
+    <path d="M790,540 L793,556 L809,559 L793,562 L790,578 L787,562 L771,559 L787,556 Z"/>
+    <path d="M510,985 L513,1000 L528,1003 L513,1006 L510,1021 L507,1006 L492,1003 L507,1000 Z"/>
+  </g>
+  <text x="600" y="1320" text-anchor="middle" fill="#D4AF37" font-family="Georgia, serif" font-size="28" letter-spacing="12">ATELIER EDITION</text>
+  <text x="600" y="1364" text-anchor="middle" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="14" letter-spacing="6">KIMBERLEY · SOUTH AFRICA</text>
+</svg>

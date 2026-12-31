@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Celeste Huggie Hoops">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#1E2430"/>
+      <stop offset="56%" stop-color="#13161D"/>
+      <stop offset="100%" stop-color="#0B0C10"/>
+    </radialGradient>
+    <linearGradient id="rh" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#9CA3AF"/>
+      <stop offset="100%" stop-color="#374151"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <g transform="translate(310,480)">
+    <circle r="92" fill="none" stroke="url(#rh)" stroke-width="26"/>
+    <g fill="#FFFFFF" opacity="0.9">
+      <circle cx="-92" cy="0" r="6"/><circle cx="-79" cy="46" r="6"/><circle cx="-46" cy="79" r="6"/>
+      <circle cx="0" cy="92" r="6"/><circle cx="46" cy="79" r="6"/><circle cx="79" cy="46" r="6"/>
+    </g>
+  </g>
+  <g transform="translate(490,520)">
+    <circle r="92" fill="none" stroke="url(#rh)" stroke-width="26"/>
+    <g fill="#FFFFFF" opacity="0.9">
+      <circle cx="92" cy="0" r="6"/><circle cx="79" cy="46" r="6"/><circle cx="46" cy="79" r="6"/>
+      <circle cx="0" cy="92" r="6"/><circle cx="-46" cy="79" r="6"/><circle cx="-79" cy="46" r="6"/>
+    </g>
+  </g>
+  <text x="400" y="845" text-anchor="middle" fill="#E5E7EB" font-family="Georgia, serif" font-size="18" letter-spacing="7">CELESTE HOOPS</text>
+  <text x="400" y="876" text-anchor="middle" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="11" letter-spacing="4">RHODIUM PLATED</text>
+</svg>

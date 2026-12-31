@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Vermeil Sculpted Studs">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="44%" r="68%">
+      <stop offset="0%" stop-color="#2D1F21"/>
+      <stop offset="56%" stop-color="#13161D"/>
+      <stop offset="100%" stop-color="#0B0C10"/>
+    </radialGradient>
+    <radialGradient id="rose" cx="35%" cy="32%" r="70%">
+      <stop offset="0%" stop-color="#FFE4DA"/>
+      <stop offset="45%" stop-color="#D79A85"/>
+      <stop offset="100%" stop-color="#764234"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <g transform="translate(310,490) rotate(-18)">
+    <path d="M0,-105 C65,-30 78,48 45,88 C18,120 -18,120 -45,88 C-78,48 -65,-30 0,-105 Z" fill="url(#rose)"/>
+    <ellipse cx="-18" cy="12" rx="14" ry="38" fill="#FFFFFF" opacity="0.28"/>
+  </g>
+  <g transform="translate(490,505) rotate(18)">
+    <path d="M0,-105 C65,-30 78,48 45,88 C18,120 -18,120 -45,88 C-78,48 -65,-30 0,-105 Z" fill="url(#rose)"/>
+    <ellipse cx="-18" cy="12" rx="14" ry="38" fill="#FFFFFF" opacity="0.28"/>
+  </g>
+  <text x="400" y="845" text-anchor="middle" fill="#E8B4A0" font-family="Georgia, serif" font-size="18" letter-spacing="7">SCULPTED STUDS</text>
+  <text x="400" y="876" text-anchor="middle" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="11" letter-spacing="4">ROSE GOLD</text>
+</svg>

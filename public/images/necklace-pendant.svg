@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Lumina Pendant Chain">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="44%" r="68%">
+      <stop offset="0%" stop-color="#212633"/>
+      <stop offset="56%" stop-color="#13161D"/>
+      <stop offset="100%" stop-color="#0B0C10"/>
+    </radialGradient>
+    <linearGradient id="sv" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+    <radialGradient id="sol" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#E5E7EB"/>
+      <stop offset="100%" stop-color="#9CA3AF"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <path d="M180,0 C235,340 340,565 400,590 C460,565 565,340 620,0" fill="none" stroke="url(#sv)" stroke-width="4.5"/>
+  <g transform="translate(400,595)">
+    <circle r="48" fill="none" stroke="url(#sv)" stroke-width="9"/>
+    <circle r="34" fill="url(#sol)"/>
+    <polygon points="0,-24 18,0 0,24 -18,0" fill="#FFFFFF" opacity="0.7"/>
+  </g>
+  <text x="400" y="845" text-anchor="middle" fill="#E5E7EB" font-family="Georgia, serif" font-size="18" letter-spacing="7">LUMINA PENDANT</text>
+  <text x="400" y="876" text-anchor="middle" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="11" letter-spacing="4">STERLING SILVER</text>
+</svg>

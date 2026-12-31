@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Aurora Herringbone Bracelet">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="44%" r="68%">
+      <stop offset="0%" stop-color="#2B1F21"/>
+      <stop offset="56%" stop-color="#13161D"/>
+      <stop offset="100%" stop-color="#0B0C10"/>
+    </radialGradient>
+    <linearGradient id="rose" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7D6C9"/>
+      <stop offset="48%" stop-color="#D79A85"/>
+      <stop offset="100%" stop-color="#8A5243"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <g transform="translate(400,490)">
+    <path d="M-260,80 C-120,-160 120,160 260,-80" fill="none" stroke="url(#rose)" stroke-width="26" stroke-linecap="round"/>
+    <path d="M-260,80 C-120,-160 120,160 260,-80" fill="none" stroke="#FFEAE1" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+    <path d="M-230,150 C-80,-70 110,220 250,-10" fill="none" stroke="url(#rose)" stroke-width="10" stroke-linecap="round" opacity="0.45"/>
+  </g>
+  <text x="400" y="845" text-anchor="middle" fill="#E8B4A0" font-family="Georgia, serif" font-size="18" letter-spacing="7">AURORA HERRINGBONE</text>
+  <text x="400" y="876" text-anchor="middle" fill="#9CA3AF" font-family="system-ui, sans-serif" font-size="11" letter-spacing="4">ROSE GOLD</text>
+</svg>
